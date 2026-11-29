@@ -1,0 +1,8 @@
+build/
+dump/
+*.obj
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.json
